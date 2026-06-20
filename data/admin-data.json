@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "storage": "json-local",
+    "databaseReady": true,
+    "notes": "Seed data mirrors the client-side local JSON schema. Replace the localJsonAdapter in admin.js with an API/database adapter when the backend is introduced."
+  },
+  "leads": [
+    {"id":"lead-1001","name":"Maya Green","email":"maya@example.com","phone":"(555) 014-8890","source":"Hemp Yurt Quote","status":"New","value":"$42,000","createdAt":"2026-06-14","notes":"Interested in two off-grid yurt kits for a wellness retreat."},
+    {"id":"lead-1002","name":"Elliot Farms","email":"ops@elliotfarms.example","phone":"(555) 018-2201","source":"Supplier Directory","status":"Qualified","value":"$8,500","createdAt":"2026-06-10","notes":"Potential bulk flower supplier. Needs compliance review."},
+    {"id":"lead-1003","name":"Riverbend Builders","email":"hello@riverbend.example","phone":"(555) 019-4377","source":"Hemp Construction","status":"Follow Up","value":"$18,200","createdAt":"2026-06-05","notes":"Asked for hempcrete panel sourcing and code documentation."}
+  ],
+  "newsletter": [
+    {"id":"sub-2001","email":"alina@example.com","name":"Alina Moore","segment":"Law Watch","status":"Active","createdAt":"2026-06-15"},
+    {"id":"sub-2002","email":"grower@example.com","name":"North Ridge Grower","segment":"Farm Directory","status":"Active","createdAt":"2026-06-12"},
+    {"id":"sub-2003","email":"builds@example.com","name":"Hemp Build Network","segment":"Construction","status":"Pending","createdAt":"2026-06-07"}
+  ],
+  "contacts": [
+    {"id":"contact-3001","name":"Sam Carter","email":"sam@example.com","topic":"Wholesale tea","priority":"Medium","status":"Open","createdAt":"2026-06-13","message":"Looking for wholesale pricing on hemp tea and coffee bundles."},
+    {"id":"contact-3002","name":"Jordan Lee","email":"jordan@example.com","topic":"Press inquiry","priority":"Low","status":"Pending","createdAt":"2026-06-09","message":"Requested founder interview for a sustainable materials feature."}
+  ],
+  "projects": [
+    {"id":"project-4001","title":"Hemp Yurt Retreat Concept","category":"Construction","status":"Draft","featured":true,"image":"creation_28.png","updatedAt":"2026-06-11"},
+    {"id":"project-4002","title":"Breathe Juices Campaign","category":"Wellness","status":"Published","featured":true,"image":"creation_30.png","updatedAt":"2026-06-04"},
+    {"id":"project-4003","title":"Hemp Coffee Marketplace","category":"Tea & Coffee","status":"Review","featured":false,"image":"creation_09.png","updatedAt":"2026-05-30"}
+  ],
+  "posts": [
+    {"id":"post-5001","title":"Why Hemp Belongs in Modern Building","author":"Breathe Editorial","status":"Draft","category":"Construction","updatedAt":"2026-06-16"},
+    {"id":"post-5002","title":"How to Read a Hemp Product COA","author":"Compliance Team","status":"Review","category":"Compliance","updatedAt":"2026-06-12"},
+    {"id":"post-5003","title":"From Soil to Shelter: The Hemp Story","author":"Breathe Editorial","status":"Published","category":"Education","updatedAt":"2026-06-01"}
+  ],
+  "settings": {
+    "siteName":"Breathe by Hemp Hub",
+    "adminEmail":"admin@breathehemphub.example",
+    "leadSlaHours":24,
+    "newsletterDoubleOptIn":true,
+    "complianceMode":"Review content before publishing"
+  }
+}
