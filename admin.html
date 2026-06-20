@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Breathe Admin | Hemp Hub Dashboard</title>
+  <meta name="description" content="Secure local administrative dashboard for Breathe by Hemp Hub leads, newsletter, inquiries, projects, and blog posts." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-body">
+  <header class="topbar admin-topbar">
+    <a class="brand brand-link" href="index.html">
+      <div class="logo">B</div>
+      <div>
+        <strong>BREATHE</strong>
+        <span>by Hemp Hub</span>
+      </div>
+    </a>
+    <nav>
+      <a href="index.html#shop">Shop</a>
+      <a href="index.html#construction">Construction</a>
+      <a href="index.html#why-hemp">Why Hemp</a>
+      <a href="index.html#law">Law Watch</a>
+      <a href="index.html#quote">Quote</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="admin-login">
+      <form id="login-form" class="login-card">
+        <p class="eyebrow">Secure Admin Access</p>
+        <h1>Breathe Operations Dashboard</h1>
+        <p>Sign in to manage leads, subscribers, inquiries, project gallery items, and blog content. Local JSON storage is used until the database layer is connected.</p>
+        <label>Email
+          <input id="admin-email" type="email" autocomplete="username" placeholder="admin@breathehemphub.com" required />
+        </label>
+        <label>Password
+          <input id="admin-password" type="password" autocomplete="current-password" placeholder="Private admin password" required />
+        </label>
+        <button type="submit">Sign In</button>
+        <p id="login-error" class="login-error" role="alert"></p>
+        <p class="login-hint">Demo credential: admin@breathehemphub.com / BreatheAdmin2026!</p>
+      </form>
+    </section>
+
+    <section class="admin-shell" hidden>
+      <aside class="admin-sidebar">
+        <div class="admin-profile">
+          <div class="logo">B</div>
+          <div>
+            <strong>Admin Console</strong>
+            <span>Local JSON mode</span>
+          </div>
+        </div>
+        <div class="admin-nav" aria-label="Dashboard navigation">
+          <button class="active" data-section="home">Dashboard Home</button>
+          <button data-section="leads">Leads</button>
+          <button data-section="newsletter">Newsletter</button>
+          <button data-section="contacts">Contact Requests</button>
+          <button data-section="projects">Projects</button>
+          <button data-section="posts">Blog Posts</button>
+          <button data-section="settings">Settings</button>
+        </div>
+        <button id="logout" class="logout-button">Log Out</button>
+      </aside>
+
+      <div class="admin-workspace">
+        <div id="admin-stats" class="admin-stats" aria-label="Dashboard metrics"></div>
+        <div id="admin-panel" class="admin-panel"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="admin-modal" class="admin-modal">
+    <form id="modal-form" method="dialog">
+      <div class="panel-head">
+        <h2 id="modal-title">Edit Record</h2>
+      </div>
+      <div id="modal-fields" class="modal-fields"></div>
+      <div class="modal-actions">
+        <button id="modal-cancel" type="button" class="secondary-button">Cancel</button>
+        <button type="submit">Save Record</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
